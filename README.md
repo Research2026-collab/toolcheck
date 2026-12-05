@@ -7,6 +7,7 @@ Statische Website des Projekts ToolCheck Inklusion der Katholischen Erwachsenenb
 | Datei oder Ordner | Zweck |
 |---|---|
 | `index.html` | die komplette Website in einer Datei |
+| `barrierefreiheit.html` | Erklärung zur Barrierefreiheit |
 | `downloads/` | alle Infoblätter als PDF und als Word-Datei |
 | `assets/` | Bilder, Logos und Schrift |
 | `favicon.svg` | Symbol im Browser-Tab |
@@ -33,7 +34,9 @@ Den ganzen Ordner unverändert auf den neuen Webspace kopieren, zum Beispiel per
 
 ## Barrierefreiheit
 
-Die Seite wurde automatisch nach WCAG 2.1 AA geprüft (axe-core, hell und dunkel, Desktop und Smartphone) und ist vollständig per Tastatur bedienbar. Ein Test mit Nutzer:innen und eine Erklärung zur Barrierefreiheit stehen noch aus.
+Die Seiten wurden automatisch nach WCAG 2.1 AA geprüft (axe-core, hell und dunkel, Desktop und Smartphone). Die Erklärung steht in `barrierefreiheit.html`. Meldungen gehen an Elisabeth Vanderheiden (ev@keb-rheinland-pfalz.de). Die Adresse steht dort in beiden Sprachfassungen. Offen sind ein Test mit Nutzer:innen und Screenreadern sowie eine PDF/UA-Prüfung.
+
+Beim Ändern eines Infoblatts die Überschriftenformate beibehalten und das PDF mit Dokumentstrukturtags exportieren. Die nachträgliche Bereinigung der Gestaltungstabellen im PDF geht bei einem neuen Export verloren.
 
 ## Lizenz
 
