@@ -8,10 +8,10 @@ Statische Website des Projekts ToolCheck Inklusion der Katholischen Erwachsenenb
 |---|---|
 | `index.html` | die komplette Website in einer Datei |
 | `downloads/` | alle Infoblätter als PDF und als Word-Datei |
+| `assets/` | Bilder, Logos und Schrift |
 | `favicon.svg` | Symbol im Browser-Tab |
-| `.nojekyll` | sorgt dafür, dass GitHub Pages die Dateien unverändert ausliefert |
 
-Die Seite braucht keinen Server, keine Datenbank und kein Build-Programm. Nur die Schrift „Atkinson Hyperlegible“ wird von Google Fonts geladen.
+Die Seite braucht keinen Server, keine Datenbank und kein Build-Programm. Die Schrift „Atkinson Hyperlegible“ liegt in `assets/fonts/` und wird vom eigenen Webspace geladen (SIL Open Font License, siehe `assets/fonts/OFL.txt`).
 
 ## Auf GitHub Pages veröffentlichen
 
@@ -22,8 +22,8 @@ Die Seite braucht keinen Server, keine Datenbank und kein Build-Programm. Nur di
 ## Ein neues Infoblatt ergänzen
 
 1. PDF und Word-Datei mit gleichem Namen in `downloads/` legen, zum Beispiel `Infoblatt_Rechnen_Einfache_Sprache.pdf` und `.docx`.
-2. In `index.html` in der Liste `READY` einen Eintrag ergänzen (Dateiname ohne Endung, Titel, kurzer Text, Seitenzahl, Symbol).
-3. Den passenden Eintrag aus der Liste `SOON` entfernen.
+2. In `index.html` im Bereich `id="ready"` einen vorhandenen Block `<article class="sheet">` kopieren und Titel, Text, Seitenzahl, Symbol, Dateinamen und Dateigrößen anpassen.
+3. Die Anzahl der Infoblätter im Einleitungssatz des Bereichs ändern.
 
 Verfügbare Symbole: `share`, `shield`, `chat`, `heart`, `mic`, `wallet`, `speaker`, `text`, `calc`, `globe`, `puzzle`.
 
