@@ -26,6 +26,8 @@ Die Seite braucht keinen Server, keine Datenbank und kein Build-Programm. Die Sc
 2. In `index.html` im Bereich `id="ready"` einen vorhandenen Block `<article class="sheet">` kopieren und Titel, Text, Seitenzahl, Symbol, Dateinamen und Dateigrößen anpassen.
 3. Die Anzahl der Infoblätter im Einleitungssatz des Bereichs ändern.
 
+Jeder neue Beschreibungstext braucht eine Fassung in Einfacher Sprache im Attribut `data-leicht` des Absatzes. Das gilt auch für den geänderten Einleitungssatz.
+
 Verfügbare Symbole: `share`, `shield`, `chat`, `heart`, `mic`, `wallet`, `speaker`, `text`, `calc`, `globe`, `puzzle`.
 
 ## Später auf einen anderen Server umziehen
@@ -34,9 +36,9 @@ Den ganzen Ordner unverändert auf den neuen Webspace kopieren, zum Beispiel per
 
 ## Barrierefreiheit
 
-Die Seiten wurden automatisch nach WCAG 2.1 AA geprüft (axe-core, hell und dunkel, Desktop und Smartphone). Die Erklärung steht in `barrierefreiheit.html`. Meldungen gehen an Elisabeth Vanderheiden (ev@keb-rheinland-pfalz.de). Die Adresse steht dort in beiden Sprachfassungen. Offen sind ein Test mit Nutzer:innen und Screenreadern sowie eine PDF/UA-Prüfung.
+Die Seiten wurden automatisch nach WCAG 2.1 AA geprüft (axe-core, hell und dunkel, Desktop und Smartphone). Die Erklärung steht in `barrierefreiheit.html`. Meldungen gehen an Elisabeth Vanderheiden (ev@keb-rheinland-pfalz.de). Die Adresse steht dort in beiden Sprachfassungen. Eine Stichprobe der PDF-Dateien hat die maschinelle Prüfung mit axesCheck bestanden (5. Dezember 2026). Offen sind die Prüfung der übrigen Dateien und die Prüfung von Hand nach PDF/UA.
 
-Beim Ändern eines Infoblatts die Überschriftenformate beibehalten und das PDF mit Dokumentstrukturtags exportieren. Die nachträgliche Bereinigung der Gestaltungstabellen im PDF geht bei einem neuen Export verloren.
+Beim Ändern eines Infoblatts die Überschriftenformate beibehalten und das PDF mit Dokumentstrukturtags exportieren. Die nachträgliche Bereinigung der Gestaltungstabellen und die ergänzten Metadaten (Titel, Sprache, PDF/UA-Kennung) gehen bei einem neuen Export verloren.
 
 ## Lizenz
 
